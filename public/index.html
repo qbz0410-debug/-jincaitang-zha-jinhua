@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1714"><title>金彩堂 · 在线炸金花</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1714;--panel:#14241f;--panel2:#1b3029;--gold:#e4bd70;--cream:#f5e8cb;--muted:#9ab0a5;--red:#e95e57;--green:#62c79a}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0,#193b2d 0,#0b1714 55%);color:var(--cream);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh}button,input{font:inherit}button{border:0;cursor:pointer;touch-action:manipulation}.shell{max-width:1100px;margin:auto;padding:18px 20px max(20px,env(safe-area-inset-bottom))}.top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:26px}.brand{display:flex;align-items:center;gap:12px}.seal{width:46px;height:46px;border:1px solid var(--gold);color:var(--gold);display:grid;place-items:center;font-size:22px;border-radius:14px;background:#19291f}.brand h1{font-family:serif;font-size:23px;letter-spacing:3px;margin:0}.brand small{display:block;color:var(--muted);letter-spacing:2px;font-size:10px;margin-top:3px}.pill{border:1px solid #2b4b3d;border-radius:20px;color:var(--green);padding:7px 12px;font-size:12px}.panel{background:linear-gradient(145deg,rgba(25,44,36,.97),rgba(17,31,26,.97));border:1px solid #2d4b3c;border-radius:22px;padding:24px;box-shadow:0 18px 60px #0005}.lobby{max-width:560px;margin:8vh auto}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase}.lobby h2{font:32px serif;margin:10px 0 8px}.sub{color:var(--muted);line-height:1.65;margin:0 0 24px}.field{display:grid;gap:8px;margin:14px 0}.field label{color:#bdd0c5;font-size:13px}.field input{width:100%;background:#0d1b16;color:var(--cream);border:1px solid #345244;border-radius:12px;padding:14px 15px;outline:none}.field input:focus{border-color:var(--gold)}.row{display:flex;gap:10px}.row>*{flex:1}.btn{background:linear-gradient(135deg,#e8c77f,#c79b4e);color:#192018;border-radius:12px;padding:14px 16px;font-weight:750;min-height:48px;box-shadow:0 5px 15px #0003}.btn.secondary{background:#20372d;color:var(--cream);border:1px solid #3c5d4b;box-shadow:none}.btn.ghost{background:transparent;color:var(--gold);border:1px solid #5f5032;box-shadow:none}.btn:disabled{opacity:.45;cursor:not-allowed}.divider{display:flex;align-items:center;gap:12px;color:#71877a;font-size:12px;margin:18px 0}.divider:before,.divider:after{content:"";height:1px;background:#30473b;flex:1}.note{font-size:12px;color:#8da295;line-height:1.6;margin-top:18px}.hidden{display:none!important}.table-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}.table-title{font:24px serif;margin:0}.room-code{color:var(--gold);letter-spacing:3px;font-weight:700}.table{position:relative;background:radial-gradient(ellipse,#28533c,#17402f 55%,#102a22);border:8px solid #6c4a29;box-shadow:inset 0 0 0 2px #c18d4e,0 14px 50px #0006;border-radius:180px;min-height:410px;padding:24px 18px;display:flex;align-items:center;justify-content:center;overflow:hidden}.felt{position:absolute;inset:12px;border:1px solid #ffffff21;border-radius:160px;pointer-events:none}.center{z-index:1;text-align:center;min-width:190px}.pot-label{font-size:12px;color:#c5d6cb;letter-spacing:1px}.pot{font:30px Georgia;color:var(--gold);margin:4px}.statusline{font-size:13px;color:#e5ebdf;min-height:24px;max-width:280px;margin:auto}.seats{position:absolute;inset:0;pointer-events:none}.seat{position:absolute;transform:translate(-50%,-50%);min-width:125px;text-align:center;pointer-events:auto}.seat-card{background:#0b1914eF;border:1px solid #476854;border-radius:14px;padding:9px 10px;box-shadow:0 6px 16px #0005}.seat.me .seat-card{border-color:var(--gold);box-shadow:0 0 0 1px #e4bd7066,0 8px 24px #0005}.seat.turn .seat-card{border-color:var(--green);box-shadow:0 0 0 2px #62c79a80,0 8px 22px #0006}.seat-name{font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;gap:5px}.seat-meta{font-size:11px;color:#a9bcb1;margin-top:4px}.seat-status{font-size:10px;color:var(--gold);margin-top:3px}.dealer{color:var(--gold);font-size:10px}.you{color:var(--green);font-size:10px}.disconnected{color:var(--red)}.cards{display:flex;justify-content:center;gap:8px;margin:18px 0 10px;min-height:93px}.card{width:62px;height:88px;background:#f4f0e5;color:#17221d;border-radius:8px;display:grid;place-items:center;font:25px Georgia;box-shadow:0 5px 12px #0005;border:1px solid #d5cfc0}.card.red{color:#c33e3e}.card.back{background:repeating-linear-gradient(45deg,#183e31 0 7px,#225240 7px 14px);color:var(--gold);border:2px solid #e0bd72}.card.small{width:38px;height:53px;font-size:17px}.hand-label{font-size:12px;color:var(--gold);height:18px}.controls{margin-top:18px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.controls .btn{min-width:112px}.compare-box{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:10px}.compare-box select{max-width:190px;background:#14231d;color:var(--cream);border:1px solid #395846;border-radius:10px;padding:10px}.bottom{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-top:15px;color:var(--muted);font-size:12px}.roster{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:15px}.roster span{font-size:11px;color:#bdd0c5;background:#162820;border:1px solid #2e493a;padding:5px 9px;border-radius:12px}.toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;background:#241c14;border:1px solid #8c6634;color:#f4d79d;padding:11px 16px;border-radius:12px;transition:.2s;z-index:8;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}.rules{margin-top:20px;padding-top:16px;border-top:1px solid #2c4639;color:#9eb2a5;font-size:12px;line-height:1.75}.rules summary{color:#c6d4cb;cursor:pointer}.footer{text-align:center;color:#607468;font-size:11px;margin:18px 0 0}@media(max-width:650px){.shell{padding:12px 12px 24px}.top{margin-bottom:17px}.brand h1{font-size:20px}.panel{padding:17px;border-radius:18px}.lobby{margin:5vh auto}.lobby h2{font-size:28px}.table{min-height:430px;border-radius:120px;padding:20px 8px}.felt{border-radius:110px}.seat{min-width:92px}.seat-card{padding:7px 6px}.seat-name{font-size:11px}.seat-meta{font-size:10px}.center{min-width:160px}.card{width:53px;height:77px}.cards{min-height:83px}.controls{gap:7px}.controls .btn{min-width:calc(33% - 8px);padding:12px 8px;font-size:13px}.table-title{font-size:20px}.bottom{align-items:flex-start;flex-direction:column}.row{flex-direction:column}}
+  </style>
+</head>
+<body>
+<div class="shell">
+  <header class="top"><div class="brand"><div class="seal">金</div><div><h1>金彩堂</h1><small>在线炸金花 · MULTIPLAYER</small></div></div><div class="pill" id="connection">● 正在连接</div></header>
+  <main>
+    <section class="panel lobby" id="lobby">
+      <div class="eyebrow">PRIVATE TABLE · UP TO 10</div><h2>和朋友开一桌</h2><p class="sub">创建房间后，把房间码发给朋友。用 iPad、iPhone 或电脑浏览器打开同一个网址即可一起玩。</p>
+      <div class="field"><label for="playerName">你的昵称</label><input id="playerName" maxlength="16" placeholder="输入昵称" autocomplete="nickname"></div>
+      <button class="btn" id="createBtn">创建新房间</button>
+      <div class="divider">或者加入朋友的房间</div>
+      <div class="row"><input id="roomCode" placeholder="输入 4 位房间码" maxlength="4" autocapitalize="characters" style="background:#0d1b16;color:var(--cream);border:1px solid #345244;border-radius:12px;padding:14px;min-width:0;text-transform:uppercase"><button class="btn secondary" id="joinBtn">加入房间</button></div>
+      <details class="rules"><summary>游戏规则</summary><p>支持 2–10 人。每局每人 10 筹码底注；未看牌跟注 10、加注 10，看牌后跟注 20、加注 20。比牌需支付 20（看牌后 40），输家弃牌。牌型从高到低：顺金、豹子、顺子、金花、对子、单张。房间内筹码仅用于娱乐，不涉及充值或现金兑换。轮到玩家后 45 秒未操作将自动弃牌。</p></details>
+      <div class="footer">房间对局由服务器同步 · 最多 10 位玩家</div>
+    </section>
+    <section class="panel hidden" id="game">
+      <div class="table-head"><div><div class="eyebrow">GOLDEN TABLE</div><h2 class="table-title">在线牌桌 <span class="room-code" id="roomLabel"></span></h2></div><button class="btn ghost" id="copyBtn">复制邀请链接</button></div>
+      <div class="table"><div class="felt"></div><div class="center"><div class="pot-label">当前底池</div><div class="pot" id="pot">0</div><div class="statusline" id="statusLine">等待玩家加入…</div><div class="cards" id="myCards"></div><div class="hand-label" id="handLabel"></div></div><div class="seats" id="seats"></div></div>
+      <div class="controls hidden" id="controls"><button class="btn secondary" data-action="see">看牌</button><button class="btn secondary" data-action="call">跟注</button><button class="btn" data-action="raise">加注</button><button class="btn ghost" data-action="fold">弃牌</button></div>
+      <div class="compare-box hidden" id="compareBox"><select id="opponent"></select><button class="btn secondary" id="compareButton" data-action="compare">比牌</button></div>
+      <div class="controls" id="lobbyControls"><button class="btn" id="startBtn">开始游戏</button></div>
+      <div class="controls hidden" id="nextControls"><button class="btn" id="nextBtn">再开一局</button></div>
+      <div class="bottom"><span id="turnInfo">分享房间码邀请朋友加入</span><span id="playerCount">0 / 10 人</span></div>
+      <div class="roster" id="roster"></div>
+      <details class="rules"><summary>规则与操作说明</summary><p>房主点击“开始游戏”。看牌会公开你已看牌的状态，但只有你本人能看到手牌；比牌时选择对手。每人初始 1000 筹码。牌型比较规则：顺金＞豹子＞顺子＞金花＞对子＞单张；A-2-3 视为最小顺子。断线可用原设备浏览器重新连接并恢复座位。</p></details>
+    </section>
+  </main>
+</div><div class="toast" id="toast"></div>
+<script src="/socket.io/socket.io.js"></script>
+<script>
+(() => {
+  const socket = io();
+  const $ = id => document.getElementById(id);
+  const me = { name: localStorage.getItem('jct_name') || '', code: '', token: '', state: null, hand: [] };
+  $('playerName').value = me.name;
+  const queryCode = new URLSearchParams(location.search).get('room'); if (queryCode) $('roomCode').value = queryCode.toUpperCase();
+  let toastTimer;
+  function toast(message) { $('toast').textContent = message; $('toast').classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(()=>$('toast').classList.remove('show'), 2600); }
+  function saveSession() { localStorage.setItem('jct_name', me.name); localStorage.setItem('jct_room', me.code); localStorage.setItem('jct_token', me.token); }
+  socket.on('connect', () => { $('connection').textContent = '● 已连接'; $('connection').style.color = 'var(--green)';
+    const code = localStorage.getItem('jct_room'), token = localStorage.getItem('jct_token');
+    if (code && token && !me.code) socket.emit('joinRoom', { code, token, name: me.name }, result => { if (result?.ok) enterRoom(result); });
+  });
+  socket.on('disconnect', () => { $('connection').textContent = '● 正在重连'; $('connection').style.color = 'var(--gold)'; });
+  socket.on('state', state => { if (state.code !== me.code) return; me.state = state; render(); });
+  socket.on('private', data => { me.hand = data.hand || []; renderHand(); });
+  socket.on('errorMessage', message => toast(message));
+  function nameInput() { me.name = ($('playerName').value || '').trim().slice(0,16) || '玩家'; saveSession(); return me.name; }
+  function enterRoom(result) { me.code = result.code; me.token = result.token; saveSession(); $('lobby').classList.add('hidden'); $('game').classList.remove('hidden'); $('roomLabel').textContent = result.code; history.replaceState({}, '', `?room=${result.code}`); }
+  $('createBtn').onclick = () => { nameInput(); socket.emit('createRoom', { name: me.name }, result => { if (!result?.ok) return toast('创建房间失败，请重试。'); enterRoom(result); }); };
+  $('joinBtn').onclick = () => { nameInput(); const code = $('roomCode').value.trim().toUpperCase(); if (code.length !== 4) return toast('请输入 4 位房间码。'); socket.emit('joinRoom', { code, name: me.name }, result => { if (!result?.ok) return toast(result?.error || '加入失败。'); enterRoom(result); }); };
+  $('startBtn').onclick = () => socket.emit('startGame', { code: me.code, token: me.token });
+  $('nextBtn').onclick = () => socket.emit('startGame', { code: me.code, token: me.token });
+  $('copyBtn').onclick = async () => { const link = `${location.origin}/?room=${me.code}`; try { await navigator.clipboard.writeText(link); toast('邀请链接已复制，发给朋友即可加入。'); } catch { prompt('复制这个邀请链接：', link); } };
+  document.querySelectorAll('[data-action]').forEach(button => button.onclick = () => {
+    const action = button.dataset.action; const payload = { code: me.code, token: me.token, action };
+    if (action === 'compare') payload.target = $('opponent').value;
+    socket.emit('action', payload);
+  });
+  function renderHand() {
+    const box = $('myCards'); box.replaceChildren();
+    if (!me.hand.length) return;
+    for (const text of me.hand) { const card = document.createElement('div'); const red = text.includes('♥') || text.includes('♦'); card.className = `card ${red?'red':''}`; card.textContent = text; box.appendChild(card); }
+    if (me.state?.status === 'playing' && me.state.players.find(p=>p.token===me.token)?.seen) {
+      const label = document.createElement('span'); label.textContent = '你的牌型：' + localHandLabel(me.hand); $('handLabel').textContent = label.textContent;
+    } else $('handLabel').textContent = '';
+  }
+  function localHandLabel(cards) {
+    const vals = cards.map(s => ({A:14,K:13,Q:12,J:11}[s[0]] || parseInt(s,10))).sort((a,b)=>a-b);
+    const suits = cards.map(s=>s.slice(-1)), flush = suits.every(s=>s===suits[0]); const same=vals[0]===vals[1]&&vals[1]===vals[2]; const pair=vals[0]===vals[1]||vals[1]===vals[2]||vals[0]===vals[2]; const straight=(vals[1]===vals[0]+1&&vals[2]===vals[1]+1)||vals.join(',')==='2,3,14';
+    if(flush&&straight)return'顺金';if(same)return'豹子';if(straight)return'顺子';if(flush)return'金花';if(pair)return'对子';return'单张';
+  }
+  function render() {
+    const s = me.state; if (!s) return;
+    $('pot').textContent = s.pot; $('statusLine').textContent = s.message; $('playerCount').textContent = `${s.players.length} / 10 人`;
+    $('lobbyControls').classList.toggle('hidden', s.status !== 'lobby'); $('nextControls').classList.toggle('hidden', s.status !== 'showdown' || s.hostToken !== me.token);
+    const own = s.players.find(p=>p.token===me.token); const isTurn = s.turnToken === me.token && s.status === 'playing';
+    $('controls').classList.toggle('hidden', !isTurn); $('compareBox').classList.toggle('hidden', !isTurn || !own?.seen || s.players.filter(p=>!p.folded&&p.token!==me.token).length<1); $('compareButton').textContent = `比牌（${own?.seen ? 40 : 20}）`;
+    $('startBtn').disabled = s.players.filter(p=>p.connected).length < 2;
+    $('turnInfo').textContent = s.status === 'playing' ? (isTurn ? '轮到你行动' : `当前行动：${s.players.find(p=>p.token===s.turnToken)?.name || '等待中'}`) : (s.status==='lobby'?'把房间码发给朋友，等至少 2 人加入。':'本局已结束，房主可开始下一局。');
+    const choices = s.players.filter(p=>!p.folded&&p.token!==me.token); const select=$('opponent'); const selected=select.value; select.replaceChildren(); for(const p of choices){const o=document.createElement('option');o.value=p.token;o.textContent=`${p.name}（${p.chips}）`;select.appendChild(o);} if(choices.some(p=>p.token===selected)) select.value=selected;
+    const seatBox=$('seats'); seatBox.replaceChildren(); const count=s.players.length; const radiusX=44, radiusY=39;
+    s.players.forEach((p,index)=>{const angle=(Math.PI*2*index/count)-Math.PI/2;const x=50+Math.cos(angle)*radiusX;const y=50+Math.sin(angle)*radiusY;const seat=document.createElement('div');seat.className=`seat${p.token===me.token?' me':''}${p.token===s.turnToken&&s.status==='playing'?' turn':''}`;seat.style.left=x+'%';seat.style.top=y+'%';const card=document.createElement('div');card.className='seat-card';const n=document.createElement('div');n.className='seat-name';n.textContent=p.name; if(p.token===me.token){const tag=document.createElement('small');tag.className='you';tag.textContent='你';n.appendChild(tag);} if(p.isDealer){const tag=document.createElement('small');tag.className='dealer';tag.textContent='庄';n.appendChild(tag);}const meta=document.createElement('div');meta.className='seat-meta';meta.textContent=`筹码 ${p.chips} · 本局 ${p.bet}`;const stat=document.createElement('div');stat.className='seat-status';stat.textContent=p.folded?(s.status==='lobby'?'等待开局':'已弃牌'):(!p.connected?'离线':p.seen?'已看牌':'未看牌');if(!p.connected)stat.classList.add('disconnected');card.append(n,meta,stat);seat.appendChild(card);seatBox.appendChild(seat);});
+    const roster=$('roster'); roster.replaceChildren(); s.players.forEach(p=>{const tag=document.createElement('span');tag.textContent=`${p.name}${p.connected?'':'（离线）'}`;roster.appendChild(tag);});
+    if (s.status==='showdown') {
+      const ownHand=s.players.find(p=>p.token===me.token)?.hand;
+      if(ownHand?.length){me.hand=ownHand;renderHand();}
+      s.players.filter(p=>p.hand?.length).forEach(p=>{if(p.token!==me.token){const seat=[...seatBox.children].find(el=>el.classList.contains('me')===false&&el.querySelector('.seat-name')?.firstChild?.textContent===p.name);if(seat){const mini=document.createElement('div');mini.style.cssText='display:flex;justify-content:center;gap:3px;margin-top:4px';p.hand.forEach(t=>{const c=document.createElement('span');c.className=`card small ${t.includes('♥')||t.includes('♦')?'red':''}`;c.textContent=t;mini.appendChild(c)});seat.appendChild(mini);}}});
+    }
+    renderHand();
+  }
+})();
+</script>
+</body></html>
