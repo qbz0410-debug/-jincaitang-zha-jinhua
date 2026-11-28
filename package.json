@@ -1,0 +1,10 @@
+{
+  "name": "jincaitang-zha-jinhua",
+  "version": "1.0.0",
+  "private": true,
+  "description": "金彩堂在线炸金花，支持 2–10 人实时对局",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": ">=18"},
+  "dependencies": {"express": "^4.21.2", "socket.io": "^4.8.1"}
+}
